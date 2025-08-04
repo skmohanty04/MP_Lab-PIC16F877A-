@@ -1,0 +1,63 @@
+[p GLOBOPT AUTOSTATIC IEEE_DBL IEEE_FLT PIC14 PICREGULAR PICMID ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 16F877A ]
+[d frameptr 0 ]
+"10 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"4 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\common\Umul8_16.c
+[v __Umul8_16 _Umul8_16 `(ui  1 e 2 0 ]
+"6 C:\Program Files\Microchip\xc8\v3.00\pic\sources\c99\pic\__eeprom.c
+[v ___eecpymem __eecpymem `(v  1 e 1 0 ]
+"39
+[v ___memcpyee __memcpyee `(v  1 e 1 0 ]
+"14 C:\Users\mohan\MPLABXProjects\BOOGIE_PATTERN.X\newmain.c
+[v _delay_1 delay_1 `(v  1 e 1 0 ]
+"26
+[v _main main `(v  1 e 1 0 ]
+"216 C:/Program Files (x86)/Microchip/MPLABX/v5.35/packs/Microchip/PIC16Fxxx_DFP/1.2.33/xc8\pic\include\proc/pic16f877a.h
+[v _PORTB PORTB `VEuc  1 e 1 @6 ]
+"1375
+[v _TRISB TRISB `VEuc  1 e 1 @134 ]
+"26 C:\Users\mohan\MPLABXProjects\BOOGIE_PATTERN.X\newmain.c
+[v _main main `(v  1 e 1 0 ]
+{
+"90
+[v main@j_46 j `i  1 a 2 6 ]
+"73
+[v main@j_43 j `i  1 a 2 4 ]
+"55
+[v main@j_40 j `i  1 a 2 2 ]
+"39
+[v main@j j `i  1 a 2 0 ]
+"89
+[v main@val2_45 val2 `uc  1 a 1 11 ]
+"72
+[v main@val2_42 val2 `uc  1 a 1 10 ]
+"54
+[v main@val2_39 val2 `uc  1 a 1 9 ]
+"38
+[v main@val2 val2 `uc  1 a 1 8 ]
+"87
+[v main@i_44 i `i  1 a 2 19 ]
+"70
+[v main@i_41 i `i  1 a 2 17 ]
+"52
+[v main@i_38 i `i  1 a 2 15 ]
+"36
+[v main@i i `i  1 a 2 13 ]
+"35
+[v main@val1 val1 `uc  1 a 1 21 ]
+"51
+[v main@val3 val3 `uc  1 a 1 12 ]
+"108
+} 0
+"14
+[v _delay_1 delay_1 `(v  1 e 1 0 ]
+{
+"18
+[v delay_1@j j `ul  1 a 4 4 ]
+"16
+[v delay_1@i i `ul  1 a 4 0 ]
+"23
+} 0
